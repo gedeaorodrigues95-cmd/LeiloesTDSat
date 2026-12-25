@@ -12,7 +12,7 @@ public class conectaDAO {
         Connection conn = null;
         Properties props = new Properties();
 
-        String url = "jdbc:mysql://localhost:3306/uc11?useSSL=false&serverTimezone=UTC";
+        String url = "jdbc:mysql://localhost:3306/uc11?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
         String usuario = "root";
         String senha = "";
 
